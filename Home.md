@@ -3,7 +3,7 @@
 ## Other Pages ##
 
 * [[Game Technologies]]
-* [[Jenins]]
+* [[Jenkins]]
 * [[Unit Testing Objective C]]
 
 ## Wiki features
