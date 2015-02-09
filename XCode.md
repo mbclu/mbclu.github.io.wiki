@@ -16,6 +16,9 @@ https://github.com/zats/AdjustFontSize-Xcode-Plugin
 
 Simply hit ```⌘ +``` or ```⌘ -``` and all fonts will be adjusted. Plugin respects different font sizes per each syntax type.
 
+## XCode Plus - Delete Line ##
+
+
 ## UI Elements in XCode ##
 
 http://www.toptal.com/ios/ios-user-interfaces-storyboards-vs-nibs-vs-custom-code
