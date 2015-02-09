@@ -15,3 +15,7 @@ Alcatraz requires Xcode Command Line Tools, which can be installed in Xcode via 
 https://github.com/zats/AdjustFontSize-Xcode-Plugin
 
 Simply hit ```⌘ +``` or ```⌘ -``` and all fonts will be adjusted. Plugin respects different font sizes per each syntax type.
+
+## UI Elements in XCode ##
+
+http://www.toptal.com/ios/ios-user-interfaces-storyboards-vs-nibs-vs-custom-code
