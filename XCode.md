@@ -21,3 +21,5 @@ Simply hit ```⌘ +``` or ```⌘ -``` and all fonts will be adjusted. Plugin res
 http://www.toptal.com/ios/ios-user-interfaces-storyboards-vs-nibs-vs-custom-code
 
 Editing Storyboards - http://www.raywenderlich.com/81879/storyboards-tutorial-swift-part-1
+
+Multiscreen launch images - http://coronalabs.com/blog/2014/10/21/tutorial-building-multi-screen-launch-images-using-xcode-6/
