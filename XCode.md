@@ -9,3 +9,9 @@ To install, open up your terminal and paste this:
 ```curl -fsSL https://raw.github.com/supermarin/Alcatraz/master/Scripts/install.sh | sh```
 
 Alcatraz requires Xcode Command Line Tools, which can be installed in Xcode via Preferences > Downloads.
+
+## Adjust Font Size Plugin ##
+
+https://github.com/zats/AdjustFontSize-Xcode-Plugin
+
+Simply hit ```⌘ +``` or ```⌘ -``` and all fonts will be adjusted. Plugin respects different font sizes per each syntax type.
