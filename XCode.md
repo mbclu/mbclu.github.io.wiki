@@ -18,6 +18,7 @@ Simply hit ```⌘ +``` or ```⌘ -``` and all fonts will be adjusted. Plugin res
 
 ## XCode Plus - Delete Line ##
 
+```⌘ D```
 
 ## UI Elements in XCode ##
 
