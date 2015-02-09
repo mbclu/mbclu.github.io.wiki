@@ -1,0 +1,11 @@
+# Plugin Mangement #
+## Alcatraz ##
+https://github.com/supermarin/Alcatraz
+
+Alcatraz is an open-source package manager for Xcode 5+. It lets you discover and install plugins, templates and color schemes without the need for manually cloning or copying files. It installs itself as a part of Xcode and it feels like home.
+
+To install, open up your terminal and paste this:
+
+```curl -fsSL https://raw.github.com/supermarin/Alcatraz/master/Scripts/install.sh | sh```
+
+Alcatraz requires Xcode Command Line Tools, which can be installed in Xcode via Preferences > Downloads.
