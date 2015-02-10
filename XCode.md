@@ -20,6 +20,10 @@ Simply hit ```⌘ +``` or ```⌘ -``` and all fonts will be adjusted. Plugin res
 
 ```⌘ D```
 
+## ***Look into SonarQube*** ##
+
+https://github.com/octo-technology/sonar-objective-c
+
 ## UI Elements in XCode ##
 
 http://www.toptal.com/ios/ios-user-interfaces-storyboards-vs-nibs-vs-custom-code
