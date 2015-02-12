@@ -3,5 +3,6 @@ This article describes the basics of the different game technologies.
 A quick skim revealed these key take-aways:
 
 * **SpriteKit** Good starting point for 2D game development
+https://developer.apple.com/library/prerelease/ios/documentation/GraphicsAnimation/Conceptual/SpriteKit_PG/Introduction/Introduction.html#//apple_ref/doc/uid/TP40013043
 * **SceneKit** An upgrade on the 2D graphics, use this kit for basic 3D games
 * **Metal** Pretty much required for hardcore games with complex graphics
