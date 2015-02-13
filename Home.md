@@ -1,11 +1,5 @@
 # Welcome
 
-## Other Pages ##
-
-* [[Game Technologies]]
-* [[Jenkins]]
-* [[Unit Testing Objective C]]
-
 ## Wiki features
 
 This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
