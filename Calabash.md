@@ -80,11 +80,11 @@ irb(main):003:0>
 ## Testing on a device ##
 There are 3 environment variables to set
 
-1. BUNDLE_ID=<com.example.app_name>
+1. BUNDLE_ID="com.example.app_name"
 
-2. DEVICE_TARGET=<UDID of the device>
+2. DEVICE_TARGET="UDID_of_the_device"
 
-3. DEVICE_ENDPOINT=<ip address of device>:
+3. DEVICE_ENDPOINT="http://ip_address_of_device:37265"
 
 ### Helpful Links: ###
 
